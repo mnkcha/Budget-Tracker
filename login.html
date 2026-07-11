@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login Page</title>
+  <link rel="stylesheet" href="styles3.css">
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+</head>
+<body>
+    <div class="tggle_btn">
+        <div class="dark-mode"></div>
+        <input type="checkbox" id="checkbox" />
+        <label for="checkbox" class="toggle_label">
+        <span class="toggle_ball">
+          <div class="extra"><i class="ri-contrast-2-fill" id="moon"></i>
+            <i class="ri-sun-line" id="sun"></i>
+          </div>
+        </span>
+      </label>
+    </div>
+  <div class="login-container">
+    <h1>Login</h1>
+    <form id="login-form">
+      <div class="input-group">
+        <label for="username">Username:</label>
+        <input type="text" id="username" required>
+      </div>
+      <div class="input-group">
+        <label for="password">Password:</label>
+        <input type="password" id="password" required>
+      </div>
+      <button type="submit">Login</button>
+      <p id="error-message" class="error-message"></p>
+    </form>
+  </div>
+
+  <script>
+    
+    const users = {
+      User1: "password123",
+      admin: "adminpass",
+      demo: "demo123",
+    };
+
+    document.getElementById('login-form').addEventListener('submit', function (e) {
+      e.preventDefault();
+      
+      const username = document.getElementById('username').value.trim();
+      const password = document.getElementById('password').value.trim();
+      const errorMessage = document.getElementById('error-message');
+
+      if (users[username] && users[username] === password) {
+        window.location.href = `landing.html?username=${encodeURIComponent(username)}`;
+      } else {
+        errorMessage.textContent = "Invalid username or password.";
+      }
+    });
+  </script>
+  <script src="script_login.js"></script>
+</body>
+</html>

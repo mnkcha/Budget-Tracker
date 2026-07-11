@@ -1,0 +1,265 @@
+body {
+  font-family: 'Roboto', Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(120deg, #f6f9fc, #dceefb);
+  color: #333;
+}
+
+.main-header {
+  background: linear-gradient(90deg, #007bff, #0056b3);
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.main-header .logo h1 {
+  margin: 0;
+  font-size: 1.8rem;
+  font-weight: bold;
+}
+
+.main-header .navigation a {
+  margin: 0 15px;
+  color: white;
+  text-decoration: none;
+  font-size: 1rem;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.main-header .navigation a:hover {
+  color: #ffcc00;
+}
+
+.main-header .navigation .login-btn {
+  background: #ff6f61;
+  padding: 8px 15px;
+  border-radius: 5px;
+  font-weight: bold;
+  transition: background 0.3s ease;
+}
+
+.main-header .navigation .login-btn:hover {
+  background: #d95550;
+}
+
+#landing {
+  padding: 100px 20px;
+  text-align: center;
+  background: linear-gradient(90deg, #eef4ff, #dceefb);
+  border-bottom-left-radius: 50px;
+  border-bottom-right-radius: 50px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+#landing h1 {
+  font-size: 2.8rem;
+  margin-bottom: 20px;
+  color: #007bff;
+}
+
+#landing p {
+  font-size: 1.2rem;
+  margin-bottom: 30px;
+  color: #555;
+}
+
+#landing button {
+  padding: 15px 30px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: white;
+  background: linear-gradient(90deg, #ff6f61, #ff4d4d);
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  box-shadow: 0 5px 10px rgba(255, 105, 97, 0.4);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+#landing button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 15px rgba(255, 105, 97, 0.6);
+}
+
+#landing button:active {
+  transform: translateY(1px);
+  box-shadow: 0 5px 10px rgba(255, 105, 97, 0.4);
+}
+
+section#features {
+  padding: 50px 20px;
+  text-align: center;
+  background: #f9f9f9;
+}
+
+section#features h2 {
+  font-size: 2rem;
+  margin-bottom: 30px;
+  color: #333;
+}
+
+.feature-card {
+  display: inline-block;
+  width: 280px;
+  margin: 20px;
+  text-align: center;
+  padding: 20px;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.feature-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 15px rgba(0, 0, 0, 0.2);
+}
+
+.feature-card img {
+  width: 80px;
+  height: 80px;
+  margin-bottom: 20px;
+}
+
+.feature-card h3 {
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+  color: #007bff;
+}
+
+.feature-card p {
+  font-size: 1rem;
+  color: #666;
+}
+
+section#blog {
+  padding: 50px 20px;
+  text-align: center;
+  background: #eef4ff;
+}
+
+section#blog h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+section#blog p {
+  font-size: 1rem;
+  color: #555;
+}
+
+section#blog a {
+  color: #007bff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+section#blog a:hover {
+  text-decoration: underline;
+}
+
+section#benefits {
+  padding: 50px 20px;
+  text-align: center;
+  background: #fff;
+}
+
+section#benefits h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+section#benefits ul {
+  list-style: none;
+  padding: 0;
+}
+
+section#benefits li {
+  font-size: 1.2rem;
+  margin: 10px 0;
+  color: #555;
+}
+
+footer {
+  background: #333;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 50px;
+}
+
+footer a {
+  color: #ffcc00;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+section#blog {
+  padding: 50px 20px;
+  text-align: center;
+  background: #eef4ff;
+  border-radius: 20px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  margin: 50px auto;
+  max-width: 800px;
+}
+
+section#blog h2 {
+  font-size: 2.5rem;
+  color: #007bff;
+  margin-bottom: 20px;
+  font-weight: bold;
+  text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.1);
+}
+
+section#blog p {
+  font-size: 1.2rem;
+  line-height: 1.8;
+  color: #555;
+  margin-bottom: 20px;
+}
+
+section#blog a {
+  color: #ff6f61;
+  text-decoration: none;
+  font-weight: bold;
+  border-bottom: 2px solid #ff6f61;
+  transition: color 0.3s, border-bottom 0.3s;
+}
+
+section#blog a:hover {
+  color: #d95550;
+  border-bottom: 2px solid #d95550;
+}
+.username-display {
+  color: ivory;
+  font-weight: bold;
+  margin-right: 15px;
+  font-size: 1rem;
+}
+.logout-btn {
+  background: #ff6f61;
+  padding: 8px 15px;
+  border-radius: 5px;
+  font-weight: bold;
+  color: white;
+  text-decoration: none;
+  font-size: 1rem;
+  transition: background 0.3s ease;
+}
+.logout-btn:hover {
+  background: #d95550;
+}

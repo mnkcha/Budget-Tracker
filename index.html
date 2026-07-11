@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Budget Tracker Landing Page</title>
+  <link rel="stylesheet" href="styles2.css">
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+</head>
+<body>
+  
+  <header class="main-header">
+    <div class="logo">
+      <h1>Budget Tracker</h1>
+    </div>
+    <nav class="navigation">
+      <a href="#get-started" id="get-started">Get Started</a>
+      <a href="#features">About Us</a>
+      <a href="#blog">Blog</a>
+      <a href="#benefits">Benefits</a>
+      <a href="#footer">Contact Us</a>
+      <span id="username-display" class="username-display" style="display: none;"></span>
+      <a href="#login" class="login-btn" id="login-btn">Login</a>
+      <a href="#" class="logout-btn" id="logout-btn" style="display: none;">Logout</a>
+    </nav>
+  </header>
+
+  <div class="landing-container">
+    <section id="landing">
+      <h1>Welcome to Budget Tracker</h1>
+      <p>Take control of your finances with ease. Set budgets, track expenses, and stay on top of your savings!</p>
+      <button id="get-started2">Get Started</button>
+    </section>
+  </div>
+  
+ 
+  <section id="features">
+    <h2>Features</h2>
+
+    <div class="feature-card">
+      <img src="expense-icon.png" alt="Expenses Icon">
+      <h3>Track Expenses</h3>
+      <p>Log your daily expenses to monitor where your money goes.</p>
+    </div>
+    <div class="feature-card">
+      <img src="analytics-icon.jpeg" alt="Analytics Icon">
+      <h3>Analyze Spending</h3>
+      <p>Visualize your spending habits with real-time updates.</p>
+    </div>
+  </section>
+
+
+  <section id="blog">
+    <h2>Our Blog</h2>
+    <p>Budget management empowers individuals and organizations to achieve financial stability and attain their goals. It provides a clear roadmap for allocating resources effectively, ensuring that every rupee is utilized wisely. By tracking income and expenses meticulously, budget management enables informed decision-making, preventing impulsive spending and fostering a sense of control over finances. It promotes financial discipline, allowing for the creation of savings and investment plans, thereby securing a brighter future. Moreover, budget management fosters transparency and accountability, facilitating better communication and collaboration within teams. In essence, it empowers individuals and organizations to make conscious financial choices, leading to a more prosperous and secure future.
+  </section>
+
+ 
+  <section id="benefits">
+    <h2>Benefits of Budget Management</h2>
+    <ul>
+      <li>Helps you avoid unnecessary debt.</li>
+      <li>Enables better financial planning for goals.</li>
+      <li>Reduces stress caused by financial uncertainties.</li>
+      <li>Improves savings for future investments.</li>
+    </ul>
+  </section>
+
+  <footer id="footer">
+    <p>&copy; 2024 Budget Tracker. All rights reserved.</p>
+    <p>Contact us: <a href="mailto:support@budgettracker.com">support@budgettracker.com</a> | Phone: +91 9456642587</p>
+  </footer>
+
+  <script>
+    
+    document.querySelectorAll('.navigation a').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        target.scrollIntoView({ behavior: 'smooth' });
+      });
+      document.getElementById('get-started').addEventListener('click', () => {
+        window.location.href = "budget_tracker.html";
+      });
+      document.getElementById('get-started2').addEventListener('click', () => {
+        window.location.href = "budget_tracker.html";
+      });
+      document.getElementById('login-btn').addEventListener('click', () => {
+        window.location.href = "login.html";
+      });
+      const params = new URLSearchParams(window.location.search);
+      const username = params.get('username');
+
+  
+      if (username) {
+        const loginBtn = document.getElementById('login-btn');
+        loginBtn.textContent = `${username}`;
+        loginBtn.href = "#";
+        loginBtn.style.pointerEvents = "none";
+        }
+        if (username) {
+          const loginBtn = document.getElementById('login-btn');
+          const logoutBtn = document.getElementById('logout-btn');
+          const usernameDisplay = document.getElementById('username-display');
+          usernameDisplay.textContent = `${username}`;
+          usernameDisplay.style.display = "inline";
+          loginBtn.style.display = "none";
+          logoutBtn.style.display = "inline";
+        }
+        document.getElementById('logout-btn').addEventListener('click', function () {
+          window.location.href = "landing.html";
+        });
+    });
+  </script>
+</body>
+</html>
