@@ -1,10 +1,27 @@
 # Budget Tracker
 
+![HTML5](https://img.shields.io/badge/HTML5-Structure-E34F26)
+![CSS3](https://img.shields.io/badge/CSS3-Styling-1572B6)
+![JavaScript](https://img.shields.io/badge/JavaScript-ES6-F7DF1E)
+![Chart.js](https://img.shields.io/badge/Chart.js-Data%20Visualization-FF6384)
+![Responsive Design](https://img.shields.io/badge/Responsive-Design-6C63FF)
+![Web Application](https://img.shields.io/badge/Web-Application-2EA44F)
+
+---
+
 ## Overview
 
 Budget Tracker is a simple web-based personal finance application that helps users manage their daily expenses and budget efficiently. The application provides separate modules for budget management, expense tracking, and financial analytics through an intuitive and responsive interface.
 
 This project was developed using HTML, CSS, and JavaScript for learning and portfolio purposes.
+
+---
+
+## Technologies & Features
+
+**HTML5 · CSS3 · JavaScript · Chart.js**
+
+The application is built using HTML5 for structure, CSS3 for styling and responsive design, JavaScript for budget and expense management logic, and Chart.js for financial data visualization and analytics.
 
 ---
 
