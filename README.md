@@ -4,7 +4,6 @@
 ![CSS3](https://img.shields.io/badge/CSS3-Styling-1572B6)
 ![JavaScript](https://img.shields.io/badge/JavaScript-ES6-F7DF1E)
 ![Chart.js](https://img.shields.io/badge/Chart.js-Data%20Visualization-FF6384)
-![Responsive Design](https://img.shields.io/badge/Responsive-Design-6C63FF)
 ![Web Application](https://img.shields.io/badge/Web-Application-2EA44F)
 
 ---
